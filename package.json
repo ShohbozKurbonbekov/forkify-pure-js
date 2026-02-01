@@ -1,0 +1,23 @@
+{
+  "name": "parcel-vanilla-starter",
+  "private": true,
+  "version": "0.0.0",
+  "source": "src/index.html",
+  "scripts": {
+    "start": "parcel",
+    "build": "parcel build"
+  },
+  "devDependencies": {
+    "@parcel/resolver-glob": "^2.16.3",
+    "@parcel/transformer-sass": "^2.16.3",
+    "parcel": "^2.16.3",
+    "parcel-plugin-static-files-copy": "^2.6.0",
+    "sass": "^1.97.3"
+  },
+  "dependencies": {
+    "core-js": "^3.48.0",
+    "fraction.js": "^5.3.4",
+    "fractional": "^1.0.0",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
